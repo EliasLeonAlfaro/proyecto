@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  productos-api:
+    build: .
+    container_name: productos-api
+    ports:
+      - "8080:8080"
+
+
